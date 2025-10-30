@@ -1,0 +1,30 @@
+/* Center the game container in the middle of the screen */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #1a1a1a; /* Dark background for better contrast */
+}
+
+/* Container for the game canvas and score */
+.game-container {
+    position: relative;
+}
+
+/* Game canvas styling */
+canvas {
+    border: 5px solid #ffffff; /* White border around the game area */
+    background-color: #000; /* Black background for the game */
+}
+
+/* Score display styling */
+.score {
+    position: absolute;
+    top: -30px; /* Position above the game canvas */
+    left: 0;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+}
